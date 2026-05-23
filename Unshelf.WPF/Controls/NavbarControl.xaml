@@ -1,0 +1,31 @@
+﻿<UserControl x:Class="Unshelf.WPF.Controls.NavbarControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Unshelf.WPF.Controls"
+             xmlns:controls="clr-namespace:Unshelf.WPF.Controls"
+             mc:Ignorable="d">
+    <Border CornerRadius="56"
+            Background="#2A2A2A"
+            Padding="8">
+        <StackPanel Orientation="Horizontal"
+                    VerticalAlignment="Center">
+            <controls:NavButton x:Name="btnGames"
+                    Icon="pack://application:,,,/Assets/sports_esports.png"
+                    IsActive="True"
+                    MouseLeftButtonUp="BtnGames_Click"/>
+
+            <controls:NavButton x:Name="btnSettings"
+                    Margin="16,0,0,0"
+                    Icon="pack://application:,,,/Assets/settings.png"
+                    IsActive="False"
+                    MouseLeftButtonUp="BtnSettings_Click"/>
+            <controls:NavButton x:Name="btnPower"
+                    Margin="16,0,0,0"
+                    Icon="pack://application:,,,/Assets/mode_off_on.png"
+                    IsActive="False"
+                    MouseLeftButtonUp="BtnPower_Click"/>
+        </StackPanel>
+    </Border>
+</UserControl>

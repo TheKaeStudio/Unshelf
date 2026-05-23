@@ -1,0 +1,46 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\border_all.png" />
+    <None Remove="Assets\explore.png" />
+    <None Remove="Assets\group.png" />
+    <None Remove="Assets\info_i.png" />
+    <None Remove="Assets\local_mall.png" />
+    <None Remove="Assets\mode_off_on.png" />
+    <None Remove="Assets\play_arrow.png" />
+    <None Remove="Assets\settings.png" />
+    <None Remove="Assets\sports_esports.png" />
+    <None Remove="Assets\trophy.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Unshelf.Data\Unshelf.Data.csproj" />
+    <ProjectReference Include="..\Unshelf.Registry\Unshelf.Registry.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Converters\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\border_all.png" />
+    <Resource Include="Assets\explore.png" />
+    <Resource Include="Assets\group.png" />
+    <Resource Include="Assets\info_i.png" />
+    <Resource Include="Assets\local_mall.png" />
+    <Resource Include="Assets\mode_off_on.png" />
+    <Resource Include="Assets\play_arrow.png" />
+    <Resource Include="Assets\settings.png" />
+    <Resource Include="Assets\sports_esports.png" />
+    <Resource Include="Assets\trophy.png" />
+  </ItemGroup>
+
+</Project>

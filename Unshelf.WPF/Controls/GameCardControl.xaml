@@ -1,0 +1,33 @@
+﻿<UserControl x:Class="Unshelf.WPF.Controls.GameCardControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Unshelf.WPF"
+             mc:Ignorable="d" 
+             Height="320" Width="320"
+             VerticalAlignment="Bottom"
+             Margin="4,0"
+             Cursor="Hand"
+             ClipToBounds="False"
+             MouseLeftButtonUp="OnClick">
+
+    <Grid ClipToBounds="False">
+        <Border x:Name="CardBorder"
+                CornerRadius="36"
+                BorderThickness="8"
+                BorderBrush="Transparent"
+                Background="Transparent"/>
+
+        <Border x:Name="ImageBorder"
+                CornerRadius="28"
+                ClipToBounds="True"
+                Margin="12">
+            <Border.Clip>
+                <RectangleGeometry RadiusX="28" RadiusY="28"
+                                   Rect="0,0,296,296"/>
+            </Border.Clip>
+            <Image x:Name="imgCover" Stretch="UniformToFill"/>
+        </Border>
+    </Grid>
+</UserControl>
