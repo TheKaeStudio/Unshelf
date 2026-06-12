@@ -4,6 +4,6 @@
              xmlns:local="clr-namespace:Unshelf"
              StartupUri="MainWindow.xaml">
     <Application.Resources>
-         
+        <SolidColorBrush x:Key="PrimaryBrush" Color="#F55757"/>
     </Application.Resources>
 </Application>

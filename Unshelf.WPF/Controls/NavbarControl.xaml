@@ -16,11 +16,24 @@
                     IsActive="True"
                     MouseLeftButtonUp="BtnGames_Click"/>
 
+            <controls:NavButton x:Name="btnLibrary"
+                     Margin="16,0,0,0"
+                     Icon="pack://application:,,,/Assets/explore.png"
+                     IsActive="False"
+                     MouseLeftButtonUp="BtnLibrary_Click"/>
+
+            <controls:NavButton x:Name="btnProfiles"
+                    Margin="16,0,0,0"
+                    Icon="pack://application:,,,/Assets/profiles.png"
+                    IsActive="False"
+                    MouseLeftButtonUp="BtnProfiles_Click"/>
+
             <controls:NavButton x:Name="btnSettings"
                     Margin="16,0,0,0"
                     Icon="pack://application:,,,/Assets/settings.png"
                     IsActive="False"
                     MouseLeftButtonUp="BtnSettings_Click"/>
+            
             <controls:NavButton x:Name="btnPower"
                     Margin="16,0,0,0"
                     Icon="pack://application:,,,/Assets/mode_off_on.png"

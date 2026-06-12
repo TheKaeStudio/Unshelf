@@ -92,10 +92,13 @@ namespace Unshelf.WPF.Controls
         {
             if (IsActive)
             {
-                ButtonBorder.Background = new SolidColorBrush(Color.FromRgb(245, 87, 87));
+                var brush = Application.Current.Resources["PrimaryBrush"] as SolidColorBrush
+                            ?? new SolidColorBrush(Color.FromRgb(245, 87, 87));
+
+                ButtonBorder.Background = brush;
                 ButtonBorder.Effect = new DropShadowEffect
                 {
-                    Color = Color.FromRgb(245, 87, 87),
+                    Color = brush.Color,
                     BlurRadius = 32,
                     Opacity = 0.6,
                     ShadowDepth = 0

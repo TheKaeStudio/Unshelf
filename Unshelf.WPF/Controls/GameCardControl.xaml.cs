@@ -20,6 +20,7 @@ namespace Unshelf.WPF.Controls
         {
             InitializeComponent();
             _game = game;
+            DataContext = game;
 
             OnCardExpanded += (expandedCard) =>
             {
@@ -27,12 +28,18 @@ namespace Unshelf.WPF.Controls
                     Collapse();
             };
 
-            imgCover.Source = new BitmapImage(
-                new Uri("https://sm.ign.com/t/ign_ap/cover/e/elden-ring/elden-ring_t2fe.1200.jpg",
-                UriKind.Absolute));
+            LoadCover(game.CoverPath);
+        }
 
-            if (!string.IsNullOrEmpty(game.CoverPath))
-                imgCover.Source = new BitmapImage(new Uri(game.CoverPath, UriKind.Absolute));
+        private void LoadCover(string? path)
+        {
+            if (string.IsNullOrEmpty(path)) return;
+
+            try
+            {
+                imgCover.Source = new BitmapImage(new Uri(path, UriKind.Absolute));
+            }
+            catch { }
         }
 
         private void OnClick(object sender, MouseButtonEventArgs e)

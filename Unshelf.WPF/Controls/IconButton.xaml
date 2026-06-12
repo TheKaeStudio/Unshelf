@@ -1,0 +1,22 @@
+﻿<UserControl x:Class="Unshelf.WPF.Controls.IconButton"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Cursor="Hand">
+
+    <Border x:Name="ButtonBorder"
+            CornerRadius="20"
+            Padding="16,10">
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+            <Image x:Name="btnIcon"
+                   Width="18" Height="18"
+                   Margin="0,0,8,0"
+                   x:FieldModifier="private"/>
+            <TextBlock x:Name="btnText"
+                       Foreground="White"
+                       FontSize="15"
+                       FontWeight="SemiBold"
+                       VerticalAlignment="Center"
+                       x:FieldModifier="private"/>
+        </StackPanel>
+    </Border>
+</UserControl>

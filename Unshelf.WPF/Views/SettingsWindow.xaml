@@ -1,12 +1,72 @@
 ﻿<Window x:Class="Unshelf.WPF.Views.SettingsWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:Unshelf.WPF.Views"
-        mc:Ignorable="d"
-        Title="Settings" Height="450" Width="800">
-    <Grid>
-        
-    </Grid>
+        Title="Settings"
+        SizeToContent="WidthAndHeight"
+        WindowStartupLocation="CenterOwner"
+        WindowStyle="None"
+        Background="Transparent"
+        AllowsTransparency="True"
+        ResizeMode="NoResize"
+        MinWidth="480">
+
+    <Border CornerRadius="20" Background="#1e1e1e" Padding="36">
+        <StackPanel Width="420">
+
+            <!-- Header -->
+            <Grid Margin="0,0,0,32">
+                <TextBlock Text="Settings" Foreground="White"
+                           FontSize="24" FontWeight="Bold"/>
+                <Border HorizontalAlignment="Right"
+                        Width="36" Height="36" CornerRadius="18"
+                        Background="#2a2a2a" Cursor="Hand"
+                        MouseLeftButtonUp="BtnClose_Click">
+                    <TextBlock Text="✕" Foreground="White"
+                               FontSize="14" FontWeight="Bold"
+                               HorizontalAlignment="Center"
+                               VerticalAlignment="Center"/>
+                </Border>
+            </Grid>
+
+            <!-- Data folder -->
+            <TextBlock Text="DATA FOLDER" Foreground="#888"
+                       FontSize="11" Margin="0,0,0,8"/>
+            <Grid Margin="0,0,0,32">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <Border Grid.Column="0" Background="#2a2a2a"
+                        CornerRadius="8" Padding="12,10">
+                    <TextBlock x:Name="txtDataFolder"
+                               Foreground="White" FontSize="13"/>
+                </Border>
+                <Border Grid.Column="1" Background="#333"
+                        CornerRadius="8" Padding="12,10"
+                        Margin="8,0,0,0" Cursor="Hand"
+                        MouseLeftButtonUp="BtnBrowseFolder_Click">
+                    <TextBlock Text="Parcourir" Foreground="White" FontSize="13"/>
+                </Border>
+            </Grid>
+
+            <!-- Primary color -->
+            <TextBlock Text="PRIMARY COLOR" Foreground="#888"
+                       FontSize="11" Margin="0,0,0,12"/>
+            <WrapPanel x:Name="ColorPanel" Margin="0,0,0,32"/>
+
+            <!-- Save -->
+            <Border CornerRadius="12" Padding="0,14"
+                    Cursor="Hand" MouseLeftButtonUp="BtnSave_Click">
+                <Border.Style>
+                    <Style TargetType="Border">
+                        <Setter Property="Background" Value="{StaticResource PrimaryBrush}"/>
+                    </Style>
+                </Border.Style>
+                <TextBlock Text="Enregistrer" Foreground="White"
+                           FontSize="15" FontWeight="Bold"
+                           HorizontalAlignment="Center"/>
+            </Border>
+
+        </StackPanel>
+    </Border>
 </Window>

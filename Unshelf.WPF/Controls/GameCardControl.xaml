@@ -27,7 +27,9 @@
                 <RectangleGeometry RadiusX="28" RadiusY="28"
                                    Rect="0,0,296,296"/>
             </Border.Clip>
-            <Image x:Name="imgCover" Stretch="UniformToFill"/>
+            <Image x:Name="imgCover" Stretch="UniformToFill"
+                   HorizontalAlignment="Center"
+                    VerticalAlignment="Center"/>
         </Border>
     </Grid>
 </UserControl>

@@ -1,0 +1,41 @@
+﻿<UserControl x:Class="Unshelf.WPF.Views.ProfileSelectionPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="#1a1a1a">
+
+    <Grid>
+        <!-- Wallpaper en fond -->
+        <Image Source="pack://application:,,,/Assets/wallpaper.jpg"
+               Stretch="UniformToFill"
+               Opacity="0.4"/>
+
+        <!-- Dégradé -->
+        <Rectangle>
+            <Rectangle.Fill>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                    <GradientStop Color="#881a1a1a" Offset="0"/>
+                    <GradientStop Color="#1a1a1a" Offset="1"/>
+                </LinearGradientBrush>
+            </Rectangle.Fill>
+        </Rectangle>
+
+        <!-- Contenu centré -->
+        <StackPanel HorizontalAlignment="Center"
+                    VerticalAlignment="Center">
+
+            <!-- Titre -->
+            <TextBlock Text="Who's playing ?"
+                       Foreground="White"
+                       FontSize="32"
+                       FontWeight="Light"
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,48"/>
+
+            <!-- Liste des profils -->
+            <StackPanel x:Name="ProfilesPanel"
+                        Orientation="Horizontal"
+                        HorizontalAlignment="Center"/>
+
+        </StackPanel>
+    </Grid>
+</UserControl>
